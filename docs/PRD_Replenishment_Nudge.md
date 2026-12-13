@@ -1,6 +1,6 @@
 # PRD: Smart Replenishment Nudge & 1-Tap Reorder Drawer
 
-**Owner:** Sarthak Budgujar | **Status:** Proposed (v1.0) | **Primary KPI:** 30-Day Reorder Rate
+**Owner:** Sarthak | **Status:** Proposed (v1.0) | **Primary KPI:** 30-Day Reorder Rate
 
 ---
 
